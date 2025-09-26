@@ -62,6 +62,14 @@ footer p {
   margin: 16px;
   float: left;
 }
+
+.error {
+  text-align: center;
+  color: rgb(247, 43, 43);
+  margin-top: 1rem;
+  font-size: 1.3rem;
+}
+
 .note h1 {
   font-size: 1.1em;
   margin-bottom: 6px;
